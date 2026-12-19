@@ -63,14 +63,4 @@ print("Location:", g.getLocation())
 
 ## Sample Output
 
-```
-Enter name: Kiran
-Enter age: 22
-Enter location: Chennai
-Name: Kiran
-Age: 22
-Location: Chennai
-```
-
-![Question-4 Output](Screenshots/Question-4.png)
-
+![Question-4 Output](screenshots/Question-4.png)

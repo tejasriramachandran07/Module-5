@@ -1,10 +1,10 @@
 class Demo:
     def __init__(self):
         self.status = "Alive"
-        print("Object status:", self.status)
+        print("Status:", self.status)
 
     def __del__(self):
-        print("Object is destroyed")
+        print("Object is being destroyed")
 
 obj = Demo()
 del obj

@@ -51,10 +51,7 @@ class Employee(Details):
         self.department = department
 
     def getEmployeeDetails(self):
-        print("Employee Name:", self.getName())
-        print("Employee Age:", self.getAge())
-        print("Employee ID:", self.employee_id)
-        print("Department:", self.department)
+        print("Employee:", self.getName(), "| Age:", self.getAge(), "| ID:", self.employee_id, "| Dept:", self.department)
 
 class Patient(Details):
     def __init__(self, name, age, patient_id, disease):
@@ -63,54 +60,24 @@ class Patient(Details):
         self.disease = disease
 
     def getPatientDetails(self):
-        print("Patient Name:", self.getName())
-        print("Patient Age:", self.getAge())
-        print("Patient ID:", self.patient_id)
-        print("Disease:", self.disease)
+        print("Patient:", self.getName(), "| Age:", self.getAge(), "| ID:", self.patient_id, "| Disease:", self.disease)
 
-ename = input("Enter employee name: ")
-eage = int(input("Enter employee age: "))
-eid = input("Enter employee ID: ")
-dept = input("Enter department: ")
+emp_name = input("Enter employee name: ")
+emp_age = int(input("Enter employee age: "))
+emp_id = input("Enter employee ID: ")
+emp_dept = input("Enter department: ")
+e = Employee(emp_name, emp_age, emp_id, emp_dept)
 
-pname = input("Enter patient name: ")
-page = int(input("Enter patient age: "))
-pid = input("Enter patient ID: ")
-disease = input("Enter disease: ")
+pat_name = input("Enter patient name: ")
+pat_age = int(input("Enter patient age: "))
+pat_id = input("Enter patient ID: ")
+pat_disease = input("Enter disease: ")
+p = Patient(pat_name, pat_age, pat_id, pat_disease)
 
-emp = Employee(ename, eage, eid, dept)
-pat = Patient(pname, page, pid, disease)
-
-print("\n--- Employee Details ---")
-emp.getEmployeeDetails()
-print("\n--- Patient Details ---")
-pat.getPatientDetails()
+e.getEmployeeDetails()
+p.getPatientDetails()
 ```
 
 ## Sample Output
 
-```
-Enter employee name: Arun
-Enter employee age: 28
-Enter employee ID: E101
-Enter department: CSE
-Enter patient name: Priya
-Enter patient age: 34
-Enter patient ID: P202
-Enter disease: Fever
-
---- Employee Details ---
-Employee Name: Arun
-Employee Age: 28
-Employee ID: E101
-Department: CSE
-
---- Patient Details ---
-Patient Name: Priya
-Patient Age: 34
-Patient ID: P202
-Disease: Fever
-```
-
-![Question-3 Output](Screenshots/Question-3.png)
-
+![Question-3 Output](screenshots/Question-3.png)

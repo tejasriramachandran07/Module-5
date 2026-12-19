@@ -38,8 +38,8 @@ class Derived(Calculation1, Calculation2):
     def Division(self, a, b):
         return a / b
 
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
 
 d = Derived()
 print("Addition:", d.Summation(a, b))
@@ -49,13 +49,4 @@ print("Division:", d.Division(a, b))
 
 ## Output Example
 
-```
-Enter first number: 20
-Enter second number: 4
-Addition: 24
-Subtraction: 16
-Division: 5.0
-```
-
-![Question-5 Output](Screenshots/Question-5.png)
-
+![Question-5 Output](screenshots/Question-5.png)

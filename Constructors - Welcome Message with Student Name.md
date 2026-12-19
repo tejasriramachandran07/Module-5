@@ -19,7 +19,7 @@ class Student:
 
     def show(self):
         print("This is non-parameterized constructor")
-        print("Welcome,", self.a)
+        print("Welcome", self.a)
 
 s = Student()
 s.show()
@@ -27,12 +27,8 @@ s.show()
 
 ## Output
 
-```
-Enter student name: Rahul
-This is non-parameterized constructor
-Welcome, Rahul
-```
-
-![Question-1 Output](Screenshots/Question-1.png)
+![Question-1 Output](screenshots/Question-1.png)
 
 ## Result
+
+Thus the Python program was executed successfully and the output was verified.

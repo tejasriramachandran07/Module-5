@@ -4,7 +4,7 @@ class Student:
 
     def show(self):
         print("This is non-parameterized constructor")
-        print("Welcome,", self.a)
+        print("Welcome", self.a)
 
 s = Student()
 s.show()

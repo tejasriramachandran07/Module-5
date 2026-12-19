@@ -26,23 +26,21 @@ The program defines a class `Demo` with:
 class Demo:
     def __init__(self):
         self.status = "Alive"
-        print("Object status:", self.status)
+        print("Status:", self.status)
 
     def __del__(self):
-        print("Object is destroyed")
+        print("Object is being destroyed")
 
 obj = Demo()
 del obj
 ```
 
+Add code Here
+
 ## 🧪 Output
 
-```
-Object status: Alive
-Object is destroyed
-```
-
-![Question-2 Output](Screenshots/Question-2.png)
+![Question-2 Output](screenshots/Question-2.png)
 
 ## Result
 
+Thus the Python program was executed successfully and the output was verified.
